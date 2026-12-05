@@ -1,11 +1,11 @@
 [project]
 name = "lakelogic-mcp"
-version = "0.1.4"
+version = "0.1.5"
 description = "A local MCP server that lets AI assistants validate, lint and explain Open Lakehouse Contracts."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
-authors = [{ name = "LakeLogic" }]
+authors = [{ name = "LakeLogic", email = "hello@lakelogic.io" }]
 keywords = [
     "mcp",
     "model-context-protocol",
@@ -39,9 +39,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://lakelogic.io"
+Homepage = "https://github.com/LakeLogic/lakelogic-mcp"
+Website = "https://www.lakelogic.io"
 Documentation = "https://mcp.lakelogic.io/"
-Repository = "https://github.com/LakeLogic/lakelogic-mcp"
+Changelog = "https://github.com/LakeLogic/lakelogic-mcp/blob/main/CHANGELOG.md"
 Issues = "https://github.com/LakeLogic/lakelogic-mcp/issues"
 "Open Lakehouse Contract" = "https://olc.lakelogic.io/"
 
