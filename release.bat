@@ -13,7 +13,7 @@ REM
 REM What it does:
 REM   0.  pytest              - the server's tests (abort if they fail)
 REM   0a. docs build          - mkdocs build --strict, if mkdocs is installed (abort on fail)
-REM   1.  cz bump             - bumps the version in all five places + git tag
+REM   1.  cz bump             - bumps the version in all six places + git tag
 REM                             (pyproject.toml, __init__.py, server.json x2, plugin.json)
 REM   2.  git cliff           - regenerates CHANGELOG.md from all tags (cliff.toml)
 REM   3.  git commit amend    - folds the changelog into the bump commit

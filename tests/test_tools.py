@@ -82,6 +82,11 @@ def test_contract_reference_reads_the_bundled_page(project):
     assert page["topic"] == "quality" and len(page["markdown"]) > 200
 
 
+@pytest.mark.parametrize("topic", tools.REFERENCE_TOPICS)
+def test_every_listed_topic_has_a_page(topic):
+    assert len(tools.contract_reference(topic)["markdown"]) > 200
+
+
 def test_export_odcs(project):
     out = tools.export_odcs("contracts/good.yaml")
     assert out["odcs"]

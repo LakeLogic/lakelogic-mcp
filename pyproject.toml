@@ -1,6 +1,6 @@
 [project]
 name = "lakelogic-mcp"
-version = "0.1.5"
+version = "0.1.6"
 description = "A local MCP server that lets AI assistants validate, lint and explain Open Lakehouse Contracts."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -63,7 +63,7 @@ packages = ["src/lakelogic_mcp"]
 testpaths = ["tests"]
 
 # Releases: release.bat (commitizen bumps, git-cliff writes CHANGELOG.md). The version lives in
-# five places; commitizen updates all of them together so they can never disagree again
+# six places; commitizen updates all of them together so they can never disagree again
 # (until 2026-10-24 __init__.py said 0.1.0 while the package was 0.1.2).
 [tool.commitizen]
 name = "cz_conventional_commits"
@@ -76,4 +76,5 @@ version_files = [
     "src/lakelogic_mcp/__init__.py:__version__",
     "server.json:\"version\"",
     "plugins/lakelogic-mcp/.claude-plugin/plugin.json:\"version\"",
+    "plugins/lakelogic-mcp/.mcp.json:lakelogic-mcp==",
 ]
