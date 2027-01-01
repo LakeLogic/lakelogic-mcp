@@ -36,6 +36,8 @@ REFERENCE_TOPICS = (
     "conformance",
     "cli",
     "schema",
+    "business-map",
+    "matching",
 )
 
 

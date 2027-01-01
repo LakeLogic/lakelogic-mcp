@@ -2,7 +2,7 @@
   "mcpServers": {
     "lakelogic": {
       "command": "uvx",
-      "args": ["lakelogic-mcp==0.1.1"]
+      "args": ["lakelogic-mcp==0.1.6"]
     }
   }
 }
